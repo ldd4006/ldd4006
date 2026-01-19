@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+##chatgpt 比豆包强，但有时候也比较傻
 <!--
 **ldd4006/ldd4006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
